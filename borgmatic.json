@@ -121,7 +121,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -224,7 +224,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -384,7 +384,7 @@
                 }
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -522,7 +522,7 @@
                 }
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -624,7 +624,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -726,7 +726,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -828,7 +828,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -910,7 +910,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1070,7 +1070,7 @@
                 }
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1173,7 +1173,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1263,7 +1263,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1353,7 +1353,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1455,7 +1455,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1537,7 +1537,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1617,7 +1617,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1697,7 +1697,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1800,7 +1800,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -1903,7 +1903,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -2006,7 +2006,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       },
@@ -2109,7 +2109,7 @@
                 "textMode": "auto"
               }
             },
-            "version": "13.0.6"
+            "version": "13.0.13"
           }
         }
       }
@@ -2484,10 +2484,10 @@
         "2h"
       ],
       "fiscalYearStartMonth": 0,
-      "from": "2026-08-30T13:27:50.467Z",
+      "from": "now-7d",
       "hideTimepicker": false,
       "timezone": "browser",
-      "to": "2026-09-13T13:27:50.467Z"
+      "to": "now"
     },
     "title": "Borgmatic",
     "variables": []
