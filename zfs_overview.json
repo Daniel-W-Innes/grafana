@@ -8624,7 +8624,7 @@
         "definition": "label_values(node_uname_info{instance=\"$instance\"}, instance)",
         "query": {
           "qryType": 1,
-          "query": "label_values(node_uname_info{instance=\"$instance\"}, instance)",
+          "query": "label_values(smartctl_device, instance)",
           "refId": "PrometheusVariableQueryEditor-VariableQuery"
         },
         "regex": "/^([^:]+)/",
